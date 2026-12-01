@@ -1,0 +1,6 @@
+{
+  "name": "RFOF-NETWORK",
+  "description": "Dezentrale Web3 Co-Creation Plattform für das 3x3x2.60m Modulzelt, Trike-Katzenbox Telemetrie, MTK-Liquidität & P2P Smart Contract Marketplace",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
